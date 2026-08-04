@@ -79,7 +79,8 @@ static jboolean nGetSphericalHarmonics(JNIEnv* env, jclass, jobject javaBuffer, 
     return success ? JNI_TRUE : JNI_FALSE;
 }
 
-JNIEXPORT jint JNI_OnLoad(JavaVM* vm, void*) {
+extern "C"
+JNIEXPORT jint registerUtils(JavaVM* vm, void*) {
     JNIEnv* env;
     if (vm->GetEnv(reinterpret_cast<void**>(&env), JNI_VERSION_1_6) != JNI_OK) {
         return -1;
