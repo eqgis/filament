@@ -18,7 +18,7 @@
 
 #include <gltfio/MaterialProvider.h>
 
-#define JAVA_MATERIAL_KEY "com/google/android/filament/gltfio/MaterialProvider$MaterialKey"
+#define JAVA_MATERIAL_KEY "com/google/android/filament/gltfio-android/MaterialProvider$MaterialKey"
 
 class MaterialKeyHelper {
 public:
